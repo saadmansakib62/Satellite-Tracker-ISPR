@@ -1,0 +1,174 @@
+{
+  "borderAreas": [
+    {
+      "name": "Tetulia / Banglabandha",
+      "lat": 26.6,
+      "lon": 88.42,
+      "sector": "NORTH-WEST"
+    },
+    {
+      "name": "Burimari Border Post",
+      "lat": 26.41,
+      "lon": 88.93,
+      "sector": "NORTH"
+    },
+    {
+      "name": "Hili Land Port",
+      "lat": 25.28,
+      "lon": 89.01,
+      "sector": "WEST"
+    },
+    {
+      "name": "Sonamasjid / Chapainawabganj",
+      "lat": 24.83,
+      "lon": 88.15,
+      "sector": "WEST"
+    },
+    {
+      "name": "Benapole Border Hub",
+      "lat": 23.04,
+      "lon": 88.89,
+      "sector": "SOUTH-WEST"
+    },
+    {
+      "name": "Bhomra / Satkhira",
+      "lat": 22.66,
+      "lon": 88.95,
+      "sector": "SOUTH-WEST"
+    },
+    {
+      "name": "Sundarbans Maritime Edge",
+      "lat": 21.82,
+      "lon": 89.45,
+      "sector": "MARITIME"
+    },
+    {
+      "name": "Haluaghat / Garo Hills",
+      "lat": 25.13,
+      "lon": 90.35,
+      "sector": "NORTH"
+    },
+    {
+      "name": "Tamabil / Jaflong",
+      "lat": 25.18,
+      "lon": 92.02,
+      "sector": "NORTH-EAST"
+    },
+    {
+      "name": "Zakiganj / Sutarkandi",
+      "lat": 24.88,
+      "lon": 92.37,
+      "sector": "EAST"
+    },
+    {
+      "name": "Akhaura Border Sector",
+      "lat": 23.87,
+      "lon": 91.21,
+      "sector": "EAST"
+    },
+    {
+      "name": "Belonia / Feni Corridor",
+      "lat": 23.22,
+      "lon": 91.45,
+      "sector": "SOUTH-EAST"
+    },
+    {
+      "name": "Bandarban / Bandar Border",
+      "lat": 22.02,
+      "lon": 92.48,
+      "sector": "CHT-EAST"
+    },
+    {
+      "name": "Teknaf / St. Martin Maritime",
+      "lat": 20.86,
+      "lon": 92.3,
+      "sector": "NAF-MARITIME"
+    }
+  ],
+  "keyInfrastructure": [
+    {
+      "name": "Dhaka Cantonment / Command HQ",
+      "lat": 23.81,
+      "lon": 90.4,
+      "type": "DEFENSE HQ"
+    },
+    {
+      "name": "Hazrat Shahjalal Intl Airport",
+      "lat": 23.84,
+      "lon": 90.4,
+      "type": "AVIATION"
+    },
+    {
+      "name": "Padma Multipurpose Bridge",
+      "lat": 23.45,
+      "lon": 90.26,
+      "type": "STRATEGIC BRIDGE"
+    },
+    {
+      "name": "Rooppur Nuclear Power Plant",
+      "lat": 24.07,
+      "lon": 89.05,
+      "type": "NUCLEAR ENERGY"
+    },
+    {
+      "name": "Chattogram Sea Port",
+      "lat": 22.31,
+      "lon": 91.81,
+      "type": "SEAPORT"
+    },
+    {
+      "name": "Matarbari Deep Sea Port",
+      "lat": 21.7,
+      "lon": 91.87,
+      "type": "DEEP SEAPORT"
+    },
+    {
+      "name": "Mongla Port Complex",
+      "lat": 22.48,
+      "lon": 89.6,
+      "type": "SEAPORT"
+    },
+    {
+      "name": "Payra Port & Power Hub",
+      "lat": 21.97,
+      "lon": 90.32,
+      "type": "ENERGY/PORT"
+    },
+    {
+      "name": "Jamuna Multipurpose Bridge",
+      "lat": 24.4,
+      "lon": 89.78,
+      "type": "STRATEGIC BRIDGE"
+    },
+    {
+      "name": "Pekua Submarine Base",
+      "lat": 21.82,
+      "lon": 91.95,
+      "type": "NAVAL BASE"
+    },
+    {
+      "name": "Sylhet Osmani Airfield",
+      "lat": 24.96,
+      "lon": 91.87,
+      "type": "AVIATION"
+    },
+    {
+      "name": "Coxs Bazar Airbase",
+      "lat": 21.45,
+      "lon": 91.96,
+      "type": "AIRBASE"
+    },
+    {
+      "name": "Gazipur Ground Station (BS-1)",
+      "lat": 24,
+      "lon": 90.42,
+      "type": "SATCOM GROUND"
+    },
+    {
+      "name": "Betbunia Satellite Station",
+      "lat": 22.57,
+      "lon": 92.01,
+      "type": "SATCOM GROUND"
+    }
+  ]
+}
